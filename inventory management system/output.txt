@@ -1,0 +1,35 @@
+
+
+## 📊 Expected Output
+
+You should get output similar to:
+
+```text
+Test 1 - Add 5 units to Product 0
+Success = 1
+
+Test 2 - Check Product 0
+Stock =  5
+
+Test 3 - Add 3 units to Product 0
+Success = 1
+
+Test 4 - Check Product 0
+Stock =  8
+
+Test 5 - Remove 4 units from Product 0
+Success = 1
+
+Test 6 - Check Product 0
+Stock =  4
+
+Test 7 - Remove 10 units from Product 0
+Success = 0
+
+Test 8 - Add 7 units to Product 2
+Success = 1
+
+Test 9 - Check Product 2
+Stock =  7
+```
+
